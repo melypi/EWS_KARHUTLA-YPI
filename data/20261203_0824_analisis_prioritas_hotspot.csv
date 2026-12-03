@@ -1,0 +1,5 @@
+Kecamatan,Desa,Waktu,Satelit,Confidence,Longitude,Latitude,in_desa,in_buffer,is_hutan,is_gambut,is_kk,in_kawasan,Prioritas_Satgas
+Bonti,Bahta,"Rabu, 02 Desember 2026 12:59:00",NASA-NOAA20,Medium,110.6066,0.33547,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
+Sekadau Hulu,Perongkan,"Rabu, 02 Desember 2026 12:59:00",NASA-NOAA20,Medium,110.89772,-0.06132,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
+Pinoh Utara,Merpak,"Rabu, 02 Desember 2026 12:59:00",NASA-NOAA20,Medium,111.98251,-0.21503,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
+Ketungau Hulu,Muakan Petinggi,"Rabu, 02 Desember 2026 13:01:00",NASA-NOAA20,Medium,110.89942,0.8597,False,False,True,False,False,True,Di Luar Area Pantauan (>1000m dari Desa)
