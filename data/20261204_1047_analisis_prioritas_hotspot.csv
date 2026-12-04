@@ -1,0 +1,6 @@
+Kecamatan,Desa,Waktu,Satelit,Confidence,Longitude,Latitude,in_desa,in_buffer,is_hutan,is_gambut,is_kk,in_kawasan,Prioritas_Satgas
+Sandai,Randau Jungkal,"Kamis, 03 Desember 2026 12:42:00",NASA-NOAA20,Medium,110.71307,-1.18948,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
+Sandai,Randau Jungkal,"Kamis, 03 Desember 2026 12:42:00",NASA-NOAA20,Medium,110.70975,-1.19314,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
+Belitang Hulu,Ijuk,"Kamis, 03 Desember 2026 12:42:00",NASA-NOAA20,Medium,111.09438,0.38802,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
+Sandai,Randau Jungkal,"Kamis, 03 Desember 2026 12:42:00",NASA-NOAA20,Medium,110.70805,-1.19023,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
+Sekadau Hilir,Semabi,"Kamis, 03 Desember 2026 12:42:00",NASA-NOAA20,Medium,110.89081,0.11591,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
