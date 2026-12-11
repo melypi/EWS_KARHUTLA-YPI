@@ -1,0 +1,2 @@
+Kecamatan,Desa,Waktu,Satelit,Confidence,Longitude,Latitude,in_desa,in_buffer,is_hutan,is_gambut,is_kk,in_kawasan,Prioritas_Satgas
+Tayan Hilir,Tanjung Bunut,"Jumat, 11 Desember 2026 00:51:00",NASA-NOAA20,Medium,110.14133,-0.0606,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
