@@ -1,0 +1,7 @@
+Kecamatan,Desa,Waktu,Satelit,Confidence,Longitude,Latitude,in_desa,in_buffer,is_hutan,is_gambut,is_kk,in_kawasan,Prioritas_Satgas
+Tumbang Titi,Titi Baru,"Jumat, 11 Desember 2026 13:31:00",NASA-NOAA20,Medium,110.61963,-1.84179,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
+Balai,Bulu Bala,"Jumat, 11 Desember 2026 13:31:00",NASA-NOAA20,Medium,110.15346,0.07594,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
+Belitang Hilir,Empajak,"Jumat, 11 Desember 2026 13:31:00",NASA-NOAA20,Medium,111.07053,0.17011,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
+Belitang Hilir,Empajak,"Jumat, 11 Desember 2026 13:31:00",NASA-NOAA20,Medium,111.06635,0.17123,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
+Mukok,Layak Omang,"Jumat, 11 Desember 2026 13:31:00",NASA-NOAA20,Medium,110.83826,0.2329,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
+Sungai Raya,Kalibandung,"Jumat, 11 Desember 2026 13:31:00",NASA-NOAA20,Medium,109.61156,-0.3316,False,False,False,True,False,True,Di Luar Area Pantauan (>1000m dari Desa)
