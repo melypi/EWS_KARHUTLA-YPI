@@ -1,0 +1,2 @@
+Kecamatan,Desa,Waktu,Satelit,Confidence,Longitude,Latitude,in_desa,in_buffer,is_hutan,is_gambut,is_kk,in_kawasan,Prioritas_Satgas
+Kapuas,Penyeladi,"Minggu, 13 Desember 2026 01:53:00",NASA-NOAA20,Medium,110.69471,0.07226,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
