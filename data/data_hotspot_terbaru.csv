@@ -1,11 +1,2 @@
 Kecamatan,Desa,Waktu,Satelit,Confidence,Longitude,Latitude,in_desa,in_buffer,is_hutan,is_gambut,is_kk,in_kawasan,Prioritas_Satgas
-Kelam Permai,Ensaid Panjang,"Minggu, 13 Desember 2026 14:54:00",NASA-MODIS,Medium,111.74292,0.10916,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
-Kelam Permai,Baning Panjang,"Minggu, 13 Desember 2026 14:54:00",NASA-MODIS,Medium,111.74983,0.10882,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
-Sengah Temila,Rabak,"Minggu, 13 Desember 2026 12:54:00",NASA-NOAA20,Medium,109.67062,0.45549,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
-Manis Mata,Sungai Buluh,"Minggu, 13 Desember 2026 12:54:00",NASA-NOAA20,Medium,111.00892,-2.63345,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
-Binjai Hulu,Mensiku,"Minggu, 13 Desember 2026 12:54:00",NASA-NOAA20,Medium,111.55186,0.23596,False,False,True,True,False,True,Di Luar Area Pantauan (>1000m dari Desa)
-Sungai Raya,Parit Dalam,"Minggu, 13 Desember 2026 12:54:00",NASA-NOAA20,Medium,109.3829,-0.07674,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
-Ketungau Tengah,Engkitan,"Minggu, 13 Desember 2026 12:54:00",NASA-NOAA20,Medium,111.36698,0.56238,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
-Ketungau Hulu,Empunak Tapang Keladan,"Minggu, 13 Desember 2026 12:54:00",NASA-NOAA20,Medium,111.01687,0.80086,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
-Manis Mata,Sungai Buluh,"Minggu, 13 Desember 2026 12:54:00",NASA-NOAA20,Medium,111.00835,-2.62962,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
-Manis Mata,Sungai Buluh,"Minggu, 13 Desember 2026 12:54:00",NASA-NOAA20,Medium,111.00365,-2.63032,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
+Sintang,Kelurahan Rawa Mambok,"Kamis, 17 Desember 2026 13:20:00",NASA-NOAA20,Medium,111.45153,0.04111,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
