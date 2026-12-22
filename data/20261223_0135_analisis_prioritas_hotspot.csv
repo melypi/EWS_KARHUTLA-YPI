@@ -1,0 +1,11 @@
+Kecamatan,Desa,Waktu,Satelit,Confidence,Longitude,Latitude,in_desa,in_buffer,is_hutan,is_gambut,is_kk,in_kawasan,Prioritas_Satgas
+Ketungau Tengah,Panggi Ruguk,"Selasa, 22 Desember 2026 15:39:00",NASA-MODIS,Medium,111.39262,0.62567,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
+Ketungau Hulu,Sepiluk,"Selasa, 22 Desember 2026 13:26:00",NASA-NOAA20,Medium,110.89339,0.75012,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
+Puring Kencana,Sungai Antu,"Selasa, 22 Desember 2026 13:26:00",NASA-NOAA20,Medium,111.60112,0.96841,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
+Balai,Empirang Ujung,"Selasa, 22 Desember 2026 13:26:00",NASA-NOAA20,Medium,110.14349,0.19673,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
+Nanga Mahap,Tembesuk,"Selasa, 22 Desember 2026 13:26:00",NASA-NOAA20,Medium,110.80666,-0.5198,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
+Seberuang,Bekuan,"Selasa, 22 Desember 2026 15:39:00",NASA-MODIS,Medium,112.07503,0.32443,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
+Silat Hilir,Perigi,"Selasa, 22 Desember 2026 15:39:00",NASA-MODIS,Medium,111.77016,0.40267,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
+Silat Hilir,Sentabai,"Selasa, 22 Desember 2026 15:39:00",NASA-MODIS,High,111.74883,0.43001,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
+Ketungau Hulu,Sungai Pisau,"Selasa, 22 Desember 2026 15:39:00",NASA-MODIS,High,111.05092,0.89159,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
+Nanga Pinoh,Tanjung Sari,"Selasa, 22 Desember 2026 15:39:00",NASA-MODIS,High,111.70646,-0.38591,False,False,False,False,False,False,Di Luar Area Pantauan (>1000m dari Desa)
